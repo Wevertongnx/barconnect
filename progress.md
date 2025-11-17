@@ -1,4 +1,4 @@
-vamos subir para o github# 📊 Registro de Progresso - BarConnect
+# 📊 Registro de Progresso - BarConnect
 
 > 🧠 **Ritual de Execução**  
 > Responda estas perguntas ANTES de iniciar qualquer sessão de código:
@@ -78,11 +78,84 @@ vamos subir para o github# 📊 Registro de Progresso - BarConnect
 
 ---
 
+### 🗓️ 14/11/2025
+
+#### ✅ O que foi feito:
+- ✅ Endpoint GET /api/auth/me criado e funcionando
+- ✅ Middleware de autenticação JWT implementado e testado
+- ✅ Compreensão do fluxo de autenticação JWT completo
+- ✅ Preparação do ambiente para desenvolvimento (revisão de setup)
+- ✅ Documentação do middleware e arquitetura de auth
+
+#### 🎯 Próximo passo:
+- Criar endpoints de CRUD de vagas (jobs):
+  - POST /api/jobs - Criar vaga
+  - GET /api/jobs - Listar vagas
+  - GET /api/jobs/[id] - Detalhes da vaga
+  - PUT /api/jobs/[id] - Editar vaga
+  - DELETE /api/jobs/[id] - Deletar vaga
+- Testar criação de vaga e candidatura
+
+#### 📝 Reflexão:
+
+**O que aprendi hoje:**
+- Entendimento profundo do middleware de autenticação JWT
+- Fluxo de validação de token e proteção de rotas
+- Importância de revisar o que já foi construído antes de avançar
+
+**Métrica de sucesso:**
+- ✅ Middleware de auth funcionando e documentado
+- ✅ Endpoint /api/auth/me protegido e testado
+- ✅ Base sólida para implementar CRUD de vagas
+
+---
+
+### 🗓️ 17/11/2025
+
+#### ✅ O que foi feito:
+- ✅ CRUD completo de vagas (jobs) implementado
+- ✅ POST /api/jobs - Criar vaga (só EMPLOYER)
+- ✅ GET /api/jobs - Listar todas as vagas
+- ✅ GET /api/jobs/[id] - Detalhes de uma vaga
+- ✅ PUT /api/jobs/[id] - Editar vaga (só dono)
+- ✅ DELETE /api/jobs/[id] - Deletar vaga (só dono)
+- ✅ Validações de permissão e autenticação
+- ✅ Correção do .env para conexão com Supabase
+- ✅ Todos os endpoints testados e funcionando
+
+#### ⚠️ O que estava travando:
+- Conexão com banco Supabase → **Resolvido** (senha com @ codificada como %40)
+- Schema do Prisma diferente do esperado → **Resolvido** (ajustado campos workerRole, date, city, value)
+- Campos duplicados (role/workerRole, salary/value) → **Resolvido**
+
+#### 🎯 Próximo passo:
+- Criar endpoints de candidaturas (applications):
+  - POST /api/jobs/[id]/apply - Candidatar-se a uma vaga
+  - GET /api/applications/me - Listar minhas candidaturas
+  - GET /api/jobs/[id]/applications - Ver candidatos (só dono)
+- Sistema de avaliações (ratings)
+
+#### 📝 Reflexão:
+
+**O que aprendi hoje:**
+- Debugging passo a passo: erro do Prisma mostra exatamente o que falta
+- Importância de validar schema antes de implementar endpoints
+- .env vs .env.local: Prisma só lê .env
+- Codificação de caracteres especiais em URLs (@ = %40)
+
+**Métrica de sucesso:**
+- ✅ CRUD completo de vagas funcionando 100%
+- ✅ 5 endpoints criados e testados
+- ✅ Autenticação e permissões implementadas
+- ✅ Primeira vaga criada, editada e deletada com sucesso
+
+---
+
 ## 📈 Métricas de Consistência
 
 | Semana | Dias Codando | Commits | Features Completas | Testes Escritos |
 |--------|--------------|---------|-------------------|-----------------|
-| 1      | 1/7         | 5+      | 1 (Auth)          | 0               |
+| 1      | 3/7         | 15+     | 3 (Auth + Me + Jobs CRUD) | 0               |
 | 2      | 0/7         | 0       | 0                 | 0               |
 | 3      | 0/7         | 0       | 0                 | 0               |
 | 4      | 0/7         | 0       | 0                 | 0               |
