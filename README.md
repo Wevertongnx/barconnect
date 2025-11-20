@@ -1,8 +1,5 @@
 # 🍻 BarConnect
 
-> 🧠 **Contrato de Mentoria Ativo**  
-> Este projeto está sob mentoria estratégica. Cada decisão será tomada com foco em clareza, impacto e evolução.  
-> **Princípio Central:** Falar o necessário para o crescimento, não o confortável. Construir uma versão que pensa, age e decide em alto nível.
 
 ---
 
